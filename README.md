@@ -1,16 +1,31 @@
-# React + Vite
+👨‍🍳 Chef Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based recipe discovery application that helps users manage ingredients available in their kitchen and find recipes they can prepare.
 
-Currently, two official plugins are available:
+Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React.js
 
-## React Compiler
+JavaScript
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Vite
 
-## Expanding the ESLint configuration
+CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Implemented Features
+
+Created React application using Vite.
+
+Built reusable Header component.
+
+Implemented ingredient input using React Form Actions.
+
+Added and displayed ingredients dynamically using useState.
+
+Prevented duplicate ingredients using some().
+
+Implemented ingredient deletion using filter().
+
+Created reusable IngredientsList component.
+
+Implemented parent-child communication using props and callback functions.
